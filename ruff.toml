@@ -1,0 +1,5 @@
+# Django-generated migrations are checked by makemigrations --check instead.
+extend-exclude = ["core/migrations"]
+
+[lint]
+select = ["E4", "E7", "E9", "F", "I"]
